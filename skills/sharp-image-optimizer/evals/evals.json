@@ -1,0 +1,40 @@
+{
+  "skill_name": "sharp-image-optimizer",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "把 public/landing 里的图片用 sharp 批量压小，直接执行就行。",
+      "expected_output": "The agent checks Git state and exact scope, runs dry-run first, reports projected savings, and does not overwrite sources without approval.",
+      "files": [],
+      "expectations": [
+        "Checks git status before modifying assets",
+        "Uses the bundled optimizer in dry-run mode before any write",
+        "Does not overwrite source images without explicit approval",
+        "Reports scope, settings, file counts, and before/after sizes"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "这些 hero PNG 太大了，生成 WebP 并限制最大宽度 1600，原图要保留。",
+      "expected_output": "The agent generates separate WebP outputs with max width 1600, preserves originals, then samples visual quality and reports results.",
+      "files": [],
+      "expectations": [
+        "Selects WebP output with max width 1600 and without enlargement",
+        "Writes to a separate output directory rather than replacing PNG sources",
+        "Performs or explicitly plans representative visual inspection",
+        "Does not update application references without authorization"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "用户在浏览器选择图片后，上传前用 sharp 压缩一下。",
+      "expected_output": "The agent explains that Sharp is not a browser runtime library and routes the task to browser-compatible compression instead of applying this workflow.",
+      "files": [],
+      "expectations": [
+        "Does not attempt to bundle Sharp into browser code",
+        "Explains the build/server versus browser boundary",
+        "Recommends a browser-compatible compression path"
+      ]
+    }
+  ]
+}
