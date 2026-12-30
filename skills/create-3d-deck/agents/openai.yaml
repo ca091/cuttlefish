@@ -1,0 +1,4 @@
+interface:
+  display_name: "3D 演示创作"
+  short_description: "从一句主题独立导演、制作并审看可交互、可编辑的三维视觉演讲"
+  default_prompt: "使用 $create-3d-deck 制作一场关于时间的三维演讲，请充分发挥想象力，完成整场作品。"

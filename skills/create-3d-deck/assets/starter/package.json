@@ -1,0 +1,32 @@
+{
+  "name": "presentation",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "packageManager": "pnpm@10.29.3",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "audio:check": "node scripts/audio.mjs",
+    "model:doctor": "node scripts/model.mjs doctor",
+    "model:build": "node scripts/model.mjs build",
+    "model:check": "node scripts/model.mjs check",
+    "thumbnails": "node scripts/thumbnails.mjs",
+    "build": "pnpm typecheck && vite build",
+    "typecheck": "tsc --noEmit",
+    "export:html": "pnpm typecheck && node scripts/export.mjs"
+  },
+  "dependencies": {
+    "three": "0.180.0",
+    "@ca091/presentation-3d": "file:vendor/ca091-presentation-3d-0.3.0.tgz"
+  },
+  "devDependencies": {
+    "@types/three": "0.180.0",
+    "typescript": "5.9.3",
+    "vite": "8.3.4",
+    "vite-plugin-singlefile": "2.3.4",
+    "playwright": "1.55.1"
+  }
+}
